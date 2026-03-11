@@ -1,0 +1,30 @@
+.menu{
+    max-width: 1440px;
+    background-color: #BDD4F4;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding: 1rem 3rem;
+    margin: 0 auto;
+    gap: 30px;
+    align-items: center;
+    
+
+
+}
+.menu>li:nth-child(1){
+    margin-right:auto ;
+}
+
+.menu>li:nth-child(1)>a{
+    margin-right:auto;
+    p{
+        font-size: 2rem;
+        font-weight: 500;
+    }
+
+    a{
+        justify-self: start;
+        align-items: self-start;
+    }
+}
